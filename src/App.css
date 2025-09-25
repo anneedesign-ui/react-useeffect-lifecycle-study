@@ -1,0 +1,226 @@
+/* App 컨테이너 - 확실한 중앙 정렬 */
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 40px 20px;
+  background-color: #f7fafc;
+}
+
+/* 메인 콘텐츠 래퍼 */
+.app-content {
+  width: 100%;
+  max-width: 800px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  margin: 0 auto;
+}
+
+/* 메인 제목 */
+.app-content h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a202c;
+  text-align: center;
+  margin-bottom: 40px;
+  letter-spacing: -0.5px;
+}
+
+/* 토글 버튼 영역 */
+.toggle-container {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* 메인 토글 버튼 */
+.toggle-btn {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 180px;
+}
+
+.toggle-btn.hide {
+  background-color: #3182ce;
+  color: white;
+}
+
+.toggle-btn.show {
+  background-color: #e53e3e;
+  color: white;
+}
+
+.toggle-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Counter 컴포넌트 */
+.counter-component {
+  background-color: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 32px;
+  margin: 24px 0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.counter-component h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d3748;
+  text-align: center;
+  margin-bottom: 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #edf2f7;
+}
+
+/* Counter 값 표시 */
+.counter-display {
+  background-color: #f7fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.counter-display p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4a5568;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counter-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2b6cb0;
+  background-color: #ebf8ff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid #bee3f8;
+}
+
+/* 버튼 그룹 */
+.button-group {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Counter 버튼들 */
+.counter-btn {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 12px 20px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 140px;
+}
+
+.counter-btn.primary {
+  background-color: #3182ce;
+  color: white;
+}
+
+.counter-btn.secondary {
+  background-color: #718096;
+  color: white;
+}
+
+.counter-btn.success {
+  background-color: #38a169;
+  color: white;
+}
+
+.counter-btn.warning {
+  background-color: #d69e2e;
+  color: white;
+}
+
+.counter-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* 학습 포인트 섹션 */
+.learning-section {
+  margin-top: 40px;
+  background-color: #f7fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 32px;
+}
+
+.learning-section h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.learning-section h3::before {
+  content: '📚';
+}
+
+.learning-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.learning-section li {
+  font-size: 16px;
+  color: #4a5568;
+  padding: 12px 0 12px 28px;
+  border-bottom: 1px solid #e2e8f0;
+  position: relative;
+}
+
+.learning-section li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #3182ce;
+  font-weight: 700;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .App {
+    padding: 20px 16px;
+  }
+  
+  .app-content {
+    padding: 24px 20px;
+  }
+  
+  .counter-display p {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .button-group {
+    flex-direction: column;
+  }
+  
+  .counter-btn {
+    width: 100%;
+  }
+}
